@@ -127,6 +127,7 @@ Architecture decisions: [`docs/adr/`](./docs/adr/README.md).
 - [`docs/limits.md`](./docs/limits.md): the deliberate limits (fractions of the smallest unit in splits drop unless cash in lieu is configured); [`docs/ROADMAP.md`](./docs/ROADMAP.md)
   says which are next to fall.
 - [`docs/baselines.md`](./docs/baselines.md): opening balances (baselines), Horizon paging, per-holder cutoffs, and blind spots.
+- [`docs/importing-a-register.md`](./docs/importing-a-register.md): the register file, choosing the as-of time (end of day, time zones), the chain-behind warning, rejected rows, and a sample file.
 - [`docs/troubleshooting-indexing.md`](./docs/troubleshooting-indexing.md): troubleshooting guide for indexing and chain errors.
 - **Scale**: [`docs/capacity.md`](./docs/capacity.md) documents measured limits up to 1,000,000 events (~1.2s replay time, ~640 MB RSS, ~322 MB SQLite footprint per million events), with reproducible benchmark script.
 - [`docs/prior-art.md`](./docs/prior-art.md): the prior-art check against the brief's first kill
